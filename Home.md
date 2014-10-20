@@ -1,14 +1,13 @@
 This is a project to create an improved ToonTalk in JavaScript to run in web browsers.
 
-A paper about ToonTalk Reborn was presented at Constructionism 2014 and can be found here: https://github.com/ToonTalk/ToonTalk/blob/master/docs/TT-Reborn-Constructionism2014_v2.doc
+[Try it now.] (http://toontalk.github.io/ToonTalk/index.html) This is a beta release and there are known minor problems with FireFox and Internet Explorer. We recommend you use Chrome until they are resolved.
 
-The latest 'release' can be explored at http://toontalk.github.io/ToonTalk/index.html.
-There are known minor problems with FireFox and Internet Explorer. We recommend you use Chrome until they are resolved.
+A [paper about ToonTalk Reborn](https://github.com/ToonTalk/ToonTalk/blob/master/docs/TT-Reborn-Constructionism2014_v2.doc) was presented at Constructionism 2014.
 
-The slides for a talk about this can be found at: http://toontalk.github.io/ToonTalk/talks/Intro/index.html?reset=1
+You may wish to see [slides for a talk about ToonTalk Reborn](http://toontalk.github.io/ToonTalk/talks/Intro/index.html?reset=1) that uses ToonTalk to add effects to the slides. Or [these slides about using ToonTalk to explore the cardinality of infinite sets](http://toontalk.github.io/ToonTalk/talks/Cardinality/title.htm)
 
-Information about ToonTalk can be found at http://toontalk.com (but some of it is appropriate only for the desktop version).
+There is much more [information about desktop ToonTalk](http://toontalk.com) but some of it is appropriate only for the desktop version.
 
-A collection of ideas and plans are described in this Google Doc: https://docs.google.com/document/d/1s4QsdUahAZoLCXgHPtAv99D12jrrMFDrGDCK0rjfcdQ/
+You might want to read [a collection of ideas and plans here] (https://docs.google.com/document/d/1s4QsdUahAZoLCXgHPtAv99D12jrrMFDrGDCK0rjfcdQ/).
 
 Contact: toontalk@gmail.com (Ken Kahn)
