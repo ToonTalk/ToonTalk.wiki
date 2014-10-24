@@ -1,3 +1,5 @@
+#  ToonTalk Reborn for the Web
+
 This is a project to create an improved ToonTalk in JavaScript to run in web browsers.
 
 [Try it now.] (http://toontalk.github.io/ToonTalk/index.html) This is a beta release and there are known minor problems with FireFox and Internet Explorer. We recommend you use Chrome until they are resolved.
