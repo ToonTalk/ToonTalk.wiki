@@ -2,7 +2,7 @@
 
 This is a project to create an improved ToonTalk in JavaScript to run in web browsers.
 
-[**Try it now!**] (http://toontalk.github.io/ToonTalk/index.html)
+[**Try it now!**] (http://toontalk.github.io/ToonTalk/index-github.html)
 
 This is a beta release tested in Chrome and FireFox. Internet Explorer 11 works fine except that it doesn't save your work to the local web storage.
 
