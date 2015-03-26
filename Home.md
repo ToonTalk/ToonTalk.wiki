@@ -6,7 +6,7 @@ This is a project to create an improved ToonTalk in JavaScript to run in web bro
 
 [**Or try it now in any of 88 languages!**] (http://toontalk.github.io/ToonTalk/?translate=1)
 
-This is a beta release tested in Chrome and FireFox. Internet Explorer 11 works fine except that published pages can't be edited. See [recent changes] (http://toontalk.github.io/ToonTalk/docs/manual/whats-new.html?reset=1).
+This is a beta release tested in Chrome, FireFox, and Internet Explorer 11. A small amount of testing has been done on iPads and Android phones. See [recent changes] (http://toontalk.github.io/ToonTalk/docs/manual/whats-new.html?reset=1).
 
 A [paper about ToonTalk Reborn](https://github.com/ToonTalk/ToonTalk/blob/master/docs/TT-Reborn-Constructionism2014_v2.doc) was presented at Constructionism 2014.
 
