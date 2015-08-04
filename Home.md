@@ -4,7 +4,7 @@ This is a project to create an improved ToonTalk in JavaScript to run in web bro
 
 [**Try it now!**] (http://toontalk.github.io/ToonTalk/)
 
-[**Or try it now in your choice of over 100 languages!**] (http://toontalk.github.io/ToonTalk/?translate=1)
+[**Or try it in your choice of over 100 languages!**] (http://toontalk.github.io/ToonTalk/?translate=1)
 
 This is a beta release tested in Chrome, FireFox, and Internet Explorer 11. A small amount of testing has been done on iPads and Android phones. See [recent changes] (http://toontalk.github.io/ToonTalk/docs/manual/whats-new.html?reset=1).
 
