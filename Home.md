@@ -7,7 +7,7 @@ This is a project to create an improved ToonTalk in JavaScript to run in web bro
 Suddenly the above stopped working in IE11, Android, and IOS. Still works fine in Chrome and FireFox on PCs.
 The following works for all modern browsers but takes much longer to load:
 
-[**Try it now!**] (http://toontalk.github.io/ToonTalk/?debugging=1)
+[**Try this if the above loads an empty work area with no widgets or tools**] (http://toontalk.github.io/ToonTalk/?debugging=1)
 
 [**Or try it in your choice of over 100 languages!**] (http://toontalk.github.io/ToonTalk/?translate=1&debugging=1)
 
