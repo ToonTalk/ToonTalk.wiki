@@ -1,10 +1,10 @@
 ToonTalk is implemented using only JavaScript and a few JavaScript libraries (JQuery, JQuery UI, and rationaljs (for big integers and rational numbers)).
 
-# File Structure
+## File Structure
 to do
-# Initialisation
+## Initialisation
 to do
-# How training robots works
+## How training robots works
 to do
 
 
