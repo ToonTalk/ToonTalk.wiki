@@ -1,6 +1,6 @@
 #  ToonTalk Reborn for the Web
 
-This is a project to create an improved ToonTalk in JavaScript to run in web browsers.
+This is a project to create an improved ToonTalk in JavaScript to run in web browsers. ToonTalk is a programming language for children that looks like a video game.
 
 [**Try it now!**](https://toontalk.github.io/ToonTalk/)
 
