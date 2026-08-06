@@ -17,3 +17,6 @@ There is much more [information about desktop ToonTalk](http://toontalk.com) but
 You might want to read [a collection of ideas and plans here](https://docs.google.com/document/d/1s4QsdUahAZoLCXgHPtAv99D12jrrMFDrGDCK0rjfcdQ/).
 
 Contact: toontalk@gmail.com (Ken Kahn)
+
+[License](https://toontalk.github.io/ToonTalk/LICENSE.md)
+[Privacy statement](https://toontalk.github.io/ToonTalk/privacy.html)
